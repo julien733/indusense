@@ -1,0 +1,550 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1270" viewBox="0 0 1600 1270">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#1f2937}.axis{stroke:#9ca3af}.box{fill:#bfdbfe;stroke:#2563eb}.median{stroke:#dc2626;stroke-width:2}.whisker{stroke:#374151}</style>
+<text x="70" y="35" font-size="24">Diagnostics boxplot par machine — valeurs observées conservées</text>
+<text x="20" y="88" font-size="16">temperature_c</text>
+<line class="axis" x1="120" y1="265" x2="1560" y2="265"/>
+<line class="whisker" x1="168.0" y1="131.34" x2="168.0" y2="228.13"/>
+<line class="whisker" x1="152.00" y1="131.34" x2="184.00" y2="131.34"/>
+<line class="whisker" x1="152.00" y1="228.13" x2="184.00" y2="228.13"/>
+<rect class="box" x="144.00" y="167.64" width="48.00" height="24.20"/>
+<line class="median" x1="144.00" y1="180.78" x2="192.00" y2="180.78"/>
+<text x="168.00" y="283" text-anchor="middle" font-size="10">MACH-01</text>
+<text x="168.00" y="104" text-anchor="middle" font-size="9">n atyp.=28</text>
+<line class="whisker" x1="264.0" y1="153.89" x2="264.0" y2="243.95"/>
+<line class="whisker" x1="248.00" y1="153.89" x2="280.00" y2="153.89"/>
+<line class="whisker" x1="248.00" y1="243.95" x2="280.00" y2="243.95"/>
+<rect class="box" x="240.00" y="187.66" width="48.00" height="22.52"/>
+<line class="median" x1="240.00" y1="198.12" x2="288.00" y2="198.12"/>
+<text x="264.00" y="283" text-anchor="middle" font-size="10">MACH-02</text>
+<text x="264.00" y="104" text-anchor="middle" font-size="9">n atyp.=19</text>
+<line class="whisker" x1="360.0" y1="117.91" x2="360.0" y2="209.73"/>
+<line class="whisker" x1="344.00" y1="117.91" x2="376.00" y2="117.91"/>
+<line class="whisker" x1="344.00" y1="209.73" x2="376.00" y2="209.73"/>
+<rect class="box" x="336.00" y="152.34" width="48.00" height="22.96"/>
+<line class="median" x1="336.00" y1="162.40" x2="384.00" y2="162.40"/>
+<text x="360.00" y="283" text-anchor="middle" font-size="10">MACH-03</text>
+<text x="360.00" y="104" text-anchor="middle" font-size="9">n atyp.=31</text>
+<line class="whisker" x1="456.0" y1="150.65" x2="456.0" y2="239.99"/>
+<line class="whisker" x1="440.00" y1="150.65" x2="472.00" y2="150.65"/>
+<line class="whisker" x1="440.00" y1="239.99" x2="472.00" y2="239.99"/>
+<rect class="box" x="432.00" y="184.15" width="48.00" height="22.33"/>
+<line class="median" x1="432.00" y1="194.87" x2="480.00" y2="194.87"/>
+<text x="456.00" y="283" text-anchor="middle" font-size="10">MACH-04</text>
+<text x="456.00" y="104" text-anchor="middle" font-size="9">n atyp.=37</text>
+<line class="whisker" x1="552.0" y1="133.15" x2="552.0" y2="229.46"/>
+<line class="whisker" x1="536.00" y1="133.15" x2="568.00" y2="133.15"/>
+<line class="whisker" x1="536.00" y1="229.46" x2="568.00" y2="229.46"/>
+<rect class="box" x="528.00" y="169.27" width="48.00" height="24.08"/>
+<line class="median" x1="528.00" y1="182.29" x2="576.00" y2="182.29"/>
+<text x="552.00" y="283" text-anchor="middle" font-size="10">MACH-05</text>
+<text x="552.00" y="104" text-anchor="middle" font-size="9">n atyp.=43</text>
+<line class="whisker" x1="648.0" y1="139.04" x2="648.0" y2="245.29"/>
+<line class="whisker" x1="632.00" y1="139.04" x2="664.00" y2="139.04"/>
+<line class="whisker" x1="632.00" y1="245.29" x2="664.00" y2="245.29"/>
+<rect class="box" x="624.00" y="178.88" width="48.00" height="26.56"/>
+<line class="median" x1="624.00" y1="193.87" x2="672.00" y2="193.87"/>
+<text x="648.00" y="283" text-anchor="middle" font-size="10">MACH-06</text>
+<text x="648.00" y="104" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="744.0" y1="131.45" x2="744.0" y2="255.16"/>
+<line class="whisker" x1="728.00" y1="131.45" x2="760.00" y2="131.45"/>
+<line class="whisker" x1="728.00" y1="255.16" x2="760.00" y2="255.16"/>
+<rect class="box" x="720.00" y="177.84" width="48.00" height="30.93"/>
+<line class="median" x1="720.00" y1="195.83" x2="768.00" y2="195.83"/>
+<text x="744.00" y="283" text-anchor="middle" font-size="10">MACH-07</text>
+<text x="744.00" y="104" text-anchor="middle" font-size="9">n atyp.=6</text>
+<line class="whisker" x1="840.0" y1="108.82" x2="840.0" y2="246.48"/>
+<line class="whisker" x1="824.00" y1="108.82" x2="856.00" y2="108.82"/>
+<line class="whisker" x1="824.00" y1="246.48" x2="856.00" y2="246.48"/>
+<rect class="box" x="816.00" y="160.44" width="48.00" height="34.41"/>
+<line class="median" x1="816.00" y1="179.55" x2="864.00" y2="179.55"/>
+<text x="840.00" y="283" text-anchor="middle" font-size="10">MACH-08</text>
+<text x="840.00" y="104" text-anchor="middle" font-size="9">n atyp.=23</text>
+<line class="whisker" x1="936.0" y1="113.95" x2="936.0" y2="260.02"/>
+<line class="whisker" x1="920.00" y1="113.95" x2="952.00" y2="113.95"/>
+<line class="whisker" x1="920.00" y1="260.02" x2="952.00" y2="260.02"/>
+<rect class="box" x="912.00" y="168.72" width="48.00" height="36.52"/>
+<line class="median" x1="912.00" y1="185.71" x2="960.00" y2="185.71"/>
+<text x="936.00" y="283" text-anchor="middle" font-size="10">MACH-09</text>
+<text x="936.00" y="104" text-anchor="middle" font-size="9">n atyp.=26</text>
+<line class="whisker" x1="1032.0" y1="114.49" x2="1032.0" y2="265.00"/>
+<line class="whisker" x1="1016.00" y1="114.49" x2="1048.00" y2="114.49"/>
+<line class="whisker" x1="1016.00" y1="265.00" x2="1048.00" y2="265.00"/>
+<rect class="box" x="1008.00" y="170.93" width="48.00" height="37.63"/>
+<line class="median" x1="1008.00" y1="186.44" x2="1056.00" y2="186.44"/>
+<text x="1032.00" y="283" text-anchor="middle" font-size="10">MACH-10</text>
+<text x="1032.00" y="104" text-anchor="middle" font-size="9">n atyp.=11</text>
+<line class="whisker" x1="1128.0" y1="109.31" x2="1128.0" y2="259.31"/>
+<line class="whisker" x1="1112.00" y1="109.31" x2="1144.00" y2="109.31"/>
+<line class="whisker" x1="1112.00" y1="259.31" x2="1144.00" y2="259.31"/>
+<rect class="box" x="1104.00" y="165.56" width="48.00" height="37.50"/>
+<line class="median" x1="1104.00" y1="181.31" x2="1152.00" y2="181.31"/>
+<text x="1128.00" y="283" text-anchor="middle" font-size="10">MACH-11</text>
+<text x="1128.00" y="104" text-anchor="middle" font-size="9">n atyp.=23</text>
+<line class="whisker" x1="1224.0" y1="118.20" x2="1224.0" y2="262.26"/>
+<line class="whisker" x1="1208.00" y1="118.20" x2="1240.00" y2="118.20"/>
+<line class="whisker" x1="1208.00" y1="262.26" x2="1240.00" y2="262.26"/>
+<rect class="box" x="1200.00" y="172.22" width="48.00" height="36.02"/>
+<line class="median" x1="1200.00" y1="190.15" x2="1248.00" y2="190.15"/>
+<text x="1224.00" y="283" text-anchor="middle" font-size="10">MACH-12</text>
+<text x="1224.00" y="104" text-anchor="middle" font-size="9">n atyp.=17</text>
+<line class="whisker" x1="1320.0" y1="105.00" x2="1320.0" y2="240.09"/>
+<line class="whisker" x1="1304.00" y1="105.00" x2="1336.00" y2="105.00"/>
+<line class="whisker" x1="1304.00" y1="240.09" x2="1336.00" y2="240.09"/>
+<rect class="box" x="1296.00" y="155.66" width="48.00" height="33.77"/>
+<line class="median" x1="1296.00" y1="174.97" x2="1344.00" y2="174.97"/>
+<text x="1320.00" y="283" text-anchor="middle" font-size="10">MACH-13</text>
+<text x="1320.00" y="104" text-anchor="middle" font-size="9">n atyp.=11</text>
+<line class="whisker" x1="1416.0" y1="129.27" x2="1416.0" y2="247.54"/>
+<line class="whisker" x1="1400.00" y1="129.27" x2="1432.00" y2="129.27"/>
+<line class="whisker" x1="1400.00" y1="247.54" x2="1432.00" y2="247.54"/>
+<rect class="box" x="1392.00" y="173.62" width="48.00" height="29.57"/>
+<line class="median" x1="1392.00" y1="190.79" x2="1440.00" y2="190.79"/>
+<text x="1416.00" y="283" text-anchor="middle" font-size="10">MACH-14</text>
+<text x="1416.00" y="104" text-anchor="middle" font-size="9">n atyp.=28</text>
+<line class="whisker" x1="1512.0" y1="131.43" x2="1512.0" y2="235.11"/>
+<line class="whisker" x1="1496.00" y1="131.43" x2="1528.00" y2="131.43"/>
+<line class="whisker" x1="1496.00" y1="235.11" x2="1528.00" y2="235.11"/>
+<rect class="box" x="1488.00" y="170.31" width="48.00" height="25.92"/>
+<line class="median" x1="1488.00" y1="184.98" x2="1536.00" y2="184.98"/>
+<text x="1512.00" y="283" text-anchor="middle" font-size="10">MACH-15</text>
+<text x="1512.00" y="104" text-anchor="middle" font-size="9">n atyp.=25</text>
+<text x="112" y="109.00" text-anchor="end" font-size="10">68.21</text>
+<text x="112" y="269.00" text-anchor="end" font-size="10">28.27</text>
+<text x="20" y="328" font-size="16">pressure_bar</text>
+<line class="axis" x1="120" y1="505" x2="1560" y2="505"/>
+<line class="whisker" x1="168.0" y1="376.71" x2="168.0" y2="476.65"/>
+<line class="whisker" x1="152.00" y1="376.71" x2="184.00" y2="376.71"/>
+<line class="whisker" x1="152.00" y1="476.65" x2="184.00" y2="476.65"/>
+<rect class="box" x="144.00" y="414.19" width="48.00" height="24.99"/>
+<line class="median" x1="144.00" y1="427.12" x2="192.00" y2="427.12"/>
+<text x="168.00" y="523" text-anchor="middle" font-size="10">MACH-01</text>
+<text x="168.00" y="344" text-anchor="middle" font-size="9">n atyp.=136</text>
+<line class="whisker" x1="264.0" y1="372.88" x2="264.0" y2="467.33"/>
+<line class="whisker" x1="248.00" y1="372.88" x2="280.00" y2="372.88"/>
+<line class="whisker" x1="248.00" y1="467.33" x2="280.00" y2="467.33"/>
+<rect class="box" x="240.00" y="408.30" width="48.00" height="23.61"/>
+<line class="median" x1="240.00" y1="419.76" x2="288.00" y2="419.76"/>
+<text x="264.00" y="523" text-anchor="middle" font-size="10">MACH-02</text>
+<text x="264.00" y="344" text-anchor="middle" font-size="9">n atyp.=180</text>
+<line class="whisker" x1="360.0" y1="381.39" x2="360.0" y2="478.12"/>
+<line class="whisker" x1="344.00" y1="381.39" x2="376.00" y2="381.39"/>
+<line class="whisker" x1="344.00" y1="478.12" x2="376.00" y2="478.12"/>
+<rect class="box" x="336.00" y="417.66" width="48.00" height="24.18"/>
+<line class="median" x1="336.00" y1="429.06" x2="384.00" y2="429.06"/>
+<text x="360.00" y="523" text-anchor="middle" font-size="10">MACH-03</text>
+<text x="360.00" y="344" text-anchor="middle" font-size="9">n atyp.=315</text>
+<line class="whisker" x1="456.0" y1="377.12" x2="456.0" y2="467.84"/>
+<line class="whisker" x1="440.00" y1="377.12" x2="472.00" y2="377.12"/>
+<line class="whisker" x1="440.00" y1="467.84" x2="472.00" y2="467.84"/>
+<rect class="box" x="432.00" y="411.14" width="48.00" height="22.68"/>
+<line class="median" x1="432.00" y1="422.09" x2="480.00" y2="422.09"/>
+<text x="456.00" y="523" text-anchor="middle" font-size="10">MACH-04</text>
+<text x="456.00" y="344" text-anchor="middle" font-size="9">n atyp.=103</text>
+<line class="whisker" x1="552.0" y1="370.10" x2="552.0" y2="468.36"/>
+<line class="whisker" x1="536.00" y1="370.10" x2="568.00" y2="370.10"/>
+<line class="whisker" x1="536.00" y1="468.36" x2="568.00" y2="468.36"/>
+<rect class="box" x="528.00" y="406.94" width="48.00" height="24.57"/>
+<line class="median" x1="528.00" y1="419.49" x2="576.00" y2="419.49"/>
+<text x="552.00" y="523" text-anchor="middle" font-size="10">MACH-05</text>
+<text x="552.00" y="344" text-anchor="middle" font-size="9">n atyp.=181</text>
+<line class="whisker" x1="648.0" y1="367.24" x2="648.0" y2="480.78"/>
+<line class="whisker" x1="632.00" y1="367.24" x2="664.00" y2="367.24"/>
+<line class="whisker" x1="632.00" y1="480.78" x2="664.00" y2="480.78"/>
+<rect class="box" x="624.00" y="409.82" width="48.00" height="28.39"/>
+<line class="median" x1="624.00" y1="425.08" x2="672.00" y2="425.08"/>
+<text x="648.00" y="523" text-anchor="middle" font-size="10">MACH-06</text>
+<text x="648.00" y="344" text-anchor="middle" font-size="9">n atyp.=150</text>
+<line class="whisker" x1="744.0" y1="355.21" x2="744.0" y2="480.71"/>
+<line class="whisker" x1="728.00" y1="355.21" x2="760.00" y2="355.21"/>
+<line class="whisker" x1="728.00" y1="480.71" x2="760.00" y2="480.71"/>
+<rect class="box" x="720.00" y="402.28" width="48.00" height="31.37"/>
+<line class="median" x1="720.00" y1="420.01" x2="768.00" y2="420.01"/>
+<text x="744.00" y="523" text-anchor="middle" font-size="10">MACH-07</text>
+<text x="744.00" y="344" text-anchor="middle" font-size="9">n atyp.=68</text>
+<line class="whisker" x1="840.0" y1="352.08" x2="840.0" y2="493.04"/>
+<line class="whisker" x1="824.00" y1="352.08" x2="856.00" y2="352.08"/>
+<line class="whisker" x1="824.00" y1="493.04" x2="856.00" y2="493.04"/>
+<rect class="box" x="816.00" y="404.94" width="48.00" height="35.24"/>
+<line class="median" x1="816.00" y1="423.56" x2="864.00" y2="423.56"/>
+<text x="840.00" y="523" text-anchor="middle" font-size="10">MACH-08</text>
+<text x="840.00" y="344" text-anchor="middle" font-size="9">n atyp.=72</text>
+<line class="whisker" x1="936.0" y1="346.84" x2="936.0" y2="497.55"/>
+<line class="whisker" x1="920.00" y1="346.84" x2="952.00" y2="346.84"/>
+<line class="whisker" x1="920.00" y1="497.55" x2="952.00" y2="497.55"/>
+<rect class="box" x="912.00" y="403.35" width="48.00" height="37.68"/>
+<line class="median" x1="912.00" y1="421.44" x2="960.00" y2="421.44"/>
+<text x="936.00" y="523" text-anchor="middle" font-size="10">MACH-09</text>
+<text x="936.00" y="344" text-anchor="middle" font-size="9">n atyp.=64</text>
+<line class="whisker" x1="1032.0" y1="348.15" x2="1032.0" y2="505.00"/>
+<line class="whisker" x1="1016.00" y1="348.15" x2="1048.00" y2="348.15"/>
+<line class="whisker" x1="1016.00" y1="505.00" x2="1048.00" y2="505.00"/>
+<rect class="box" x="1008.00" y="406.97" width="48.00" height="39.21"/>
+<line class="median" x1="1008.00" y1="424.25" x2="1056.00" y2="424.25"/>
+<text x="1032.00" y="523" text-anchor="middle" font-size="10">MACH-10</text>
+<text x="1032.00" y="344" text-anchor="middle" font-size="9">n atyp.=94</text>
+<line class="whisker" x1="1128.0" y1="348.15" x2="1128.0" y2="502.47"/>
+<line class="whisker" x1="1112.00" y1="348.15" x2="1144.00" y2="348.15"/>
+<line class="whisker" x1="1112.00" y1="502.47" x2="1144.00" y2="502.47"/>
+<rect class="box" x="1104.00" y="406.02" width="48.00" height="38.58"/>
+<line class="median" x1="1104.00" y1="422.70" x2="1152.00" y2="422.70"/>
+<text x="1128.00" y="523" text-anchor="middle" font-size="10">MACH-11</text>
+<text x="1128.00" y="344" text-anchor="middle" font-size="9">n atyp.=24</text>
+<line class="whisker" x1="1224.0" y1="345.00" x2="1224.0" y2="493.51"/>
+<line class="whisker" x1="1208.00" y1="345.00" x2="1240.00" y2="345.00"/>
+<line class="whisker" x1="1208.00" y1="493.51" x2="1240.00" y2="493.51"/>
+<rect class="box" x="1200.00" y="400.69" width="48.00" height="37.13"/>
+<line class="median" x1="1200.00" y1="419.52" x2="1248.00" y2="419.52"/>
+<text x="1224.00" y="523" text-anchor="middle" font-size="10">MACH-12</text>
+<text x="1224.00" y="344" text-anchor="middle" font-size="9">n atyp.=78</text>
+<line class="whisker" x1="1320.0" y1="360.85" x2="1320.0" y2="500.38"/>
+<line class="whisker" x1="1304.00" y1="360.85" x2="1336.00" y2="360.85"/>
+<line class="whisker" x1="1304.00" y1="500.38" x2="1336.00" y2="500.38"/>
+<rect class="box" x="1296.00" y="413.18" width="48.00" height="34.88"/>
+<line class="median" x1="1296.00" y1="432.52" x2="1344.00" y2="432.52"/>
+<text x="1320.00" y="523" text-anchor="middle" font-size="10">MACH-13</text>
+<text x="1320.00" y="344" text-anchor="middle" font-size="9">n atyp.=119</text>
+<line class="whisker" x1="1416.0" y1="367.66" x2="1416.0" y2="485.52"/>
+<line class="whisker" x1="1400.00" y1="367.66" x2="1432.00" y2="367.66"/>
+<line class="whisker" x1="1400.00" y1="485.52" x2="1432.00" y2="485.52"/>
+<rect class="box" x="1392.00" y="411.86" width="48.00" height="29.46"/>
+<line class="median" x1="1392.00" y1="428.17" x2="1440.00" y2="428.17"/>
+<text x="1416.00" y="523" text-anchor="middle" font-size="10">MACH-14</text>
+<text x="1416.00" y="344" text-anchor="middle" font-size="9">n atyp.=42</text>
+<line class="whisker" x1="1512.0" y1="372.09" x2="1512.0" y2="477.48"/>
+<line class="whisker" x1="1496.00" y1="372.09" x2="1528.00" y2="372.09"/>
+<line class="whisker" x1="1496.00" y1="477.48" x2="1528.00" y2="477.48"/>
+<rect class="box" x="1488.00" y="411.61" width="48.00" height="26.35"/>
+<line class="median" x1="1488.00" y1="425.85" x2="1536.00" y2="425.85"/>
+<text x="1512.00" y="523" text-anchor="middle" font-size="10">MACH-15</text>
+<text x="1512.00" y="344" text-anchor="middle" font-size="9">n atyp.=93</text>
+<text x="112" y="349.00" text-anchor="end" font-size="10">206.7</text>
+<text x="112" y="509.00" text-anchor="end" font-size="10">192.9</text>
+<text x="20" y="568" font-size="16">voltage_mean_v</text>
+<line class="axis" x1="120" y1="745" x2="1560" y2="745"/>
+<line class="whisker" x1="168.0" y1="641.01" x2="168.0" y2="697.78"/>
+<line class="whisker" x1="152.00" y1="641.01" x2="184.00" y2="641.01"/>
+<line class="whisker" x1="152.00" y1="697.78" x2="184.00" y2="697.78"/>
+<rect class="box" x="144.00" y="662.29" width="48.00" height="14.19"/>
+<line class="median" x1="144.00" y1="669.75" x2="192.00" y2="669.75"/>
+<text x="168.00" y="763" text-anchor="middle" font-size="10">MACH-01</text>
+<text x="168.00" y="584" text-anchor="middle" font-size="9">n atyp.=167</text>
+<line class="whisker" x1="264.0" y1="653.56" x2="264.0" y2="706.25"/>
+<line class="whisker" x1="248.00" y1="653.56" x2="280.00" y2="653.56"/>
+<line class="whisker" x1="248.00" y1="706.25" x2="280.00" y2="706.25"/>
+<rect class="box" x="240.00" y="673.32" width="48.00" height="13.17"/>
+<line class="median" x1="240.00" y1="679.55" x2="288.00" y2="679.55"/>
+<text x="264.00" y="763" text-anchor="middle" font-size="10">MACH-02</text>
+<text x="264.00" y="584" text-anchor="middle" font-size="9">n atyp.=138</text>
+<line class="whisker" x1="360.0" y1="612.01" x2="360.0" y2="664.69"/>
+<line class="whisker" x1="344.00" y1="612.01" x2="376.00" y2="612.01"/>
+<line class="whisker" x1="344.00" y1="664.69" x2="376.00" y2="664.69"/>
+<rect class="box" x="336.00" y="631.76" width="48.00" height="13.17"/>
+<line class="median" x1="336.00" y1="638.10" x2="384.00" y2="638.10"/>
+<text x="360.00" y="763" text-anchor="middle" font-size="10">MACH-03</text>
+<text x="360.00" y="584" text-anchor="middle" font-size="9">n atyp.=222</text>
+<line class="whisker" x1="456.0" y1="663.72" x2="456.0" y2="716.00"/>
+<line class="whisker" x1="440.00" y1="663.72" x2="472.00" y2="663.72"/>
+<line class="whisker" x1="440.00" y1="716.00" x2="472.00" y2="716.00"/>
+<rect class="box" x="432.00" y="683.33" width="48.00" height="13.07"/>
+<line class="median" x1="432.00" y1="689.76" x2="480.00" y2="689.76"/>
+<text x="456.00" y="763" text-anchor="middle" font-size="10">MACH-04</text>
+<text x="456.00" y="584" text-anchor="middle" font-size="9">n atyp.=136</text>
+<line class="whisker" x1="552.0" y1="621.35" x2="552.0" y2="676.90"/>
+<line class="whisker" x1="536.00" y1="621.35" x2="568.00" y2="621.35"/>
+<line class="whisker" x1="536.00" y1="676.90" x2="568.00" y2="676.90"/>
+<rect class="box" x="528.00" y="642.18" width="48.00" height="13.89"/>
+<line class="median" x1="528.00" y1="649.33" x2="576.00" y2="649.33"/>
+<text x="552.00" y="763" text-anchor="middle" font-size="10">MACH-05</text>
+<text x="552.00" y="584" text-anchor="middle" font-size="9">n atyp.=197</text>
+<line class="whisker" x1="648.0" y1="627.99" x2="648.0" y2="690.88"/>
+<line class="whisker" x1="632.00" y1="627.99" x2="664.00" y2="627.99"/>
+<line class="whisker" x1="632.00" y1="690.88" x2="664.00" y2="690.88"/>
+<rect class="box" x="624.00" y="651.57" width="48.00" height="15.72"/>
+<line class="median" x1="624.00" y1="660.66" x2="672.00" y2="660.66"/>
+<text x="648.00" y="763" text-anchor="middle" font-size="10">MACH-06</text>
+<text x="648.00" y="584" text-anchor="middle" font-size="9">n atyp.=43</text>
+<line class="whisker" x1="744.0" y1="632.53" x2="744.0" y2="706.46"/>
+<line class="whisker" x1="728.00" y1="632.53" x2="760.00" y2="632.53"/>
+<line class="whisker" x1="728.00" y1="706.46" x2="760.00" y2="706.46"/>
+<rect class="box" x="720.00" y="660.25" width="48.00" height="18.48"/>
+<line class="median" x1="720.00" y1="670.77" x2="768.00" y2="670.77"/>
+<text x="744.00" y="763" text-anchor="middle" font-size="10">MACH-07</text>
+<text x="744.00" y="584" text-anchor="middle" font-size="9">n atyp.=6</text>
+<line class="whisker" x1="840.0" y1="585.00" x2="840.0" y2="671.59"/>
+<line class="whisker" x1="824.00" y1="585.00" x2="856.00" y2="585.00"/>
+<line class="whisker" x1="824.00" y1="671.59" x2="856.00" y2="671.59"/>
+<rect class="box" x="816.00" y="617.47" width="48.00" height="21.65"/>
+<line class="median" x1="816.00" y1="629.21" x2="864.00" y2="629.21"/>
+<text x="840.00" y="763" text-anchor="middle" font-size="10">MACH-08</text>
+<text x="840.00" y="584" text-anchor="middle" font-size="9">n atyp.=82</text>
+<line class="whisker" x1="936.0" y1="624.06" x2="936.0" y2="715.13"/>
+<line class="whisker" x1="920.00" y1="624.06" x2="952.00" y2="624.06"/>
+<line class="whisker" x1="920.00" y1="715.13" x2="952.00" y2="715.13"/>
+<rect class="box" x="912.00" y="658.21" width="48.00" height="22.77"/>
+<line class="median" x1="912.00" y1="669.03" x2="960.00" y2="669.03"/>
+<text x="936.00" y="763" text-anchor="middle" font-size="10">MACH-09</text>
+<text x="936.00" y="584" text-anchor="middle" font-size="9">n atyp.=26</text>
+<line class="whisker" x1="1032.0" y1="642.95" x2="1032.0" y2="738.11"/>
+<line class="whisker" x1="1016.00" y1="642.95" x2="1048.00" y2="642.95"/>
+<line class="whisker" x1="1016.00" y1="738.11" x2="1048.00" y2="738.11"/>
+<rect class="box" x="1008.00" y="678.63" width="48.00" height="23.79"/>
+<line class="median" x1="1008.00" y1="688.64" x2="1056.00" y2="688.64"/>
+<text x="1032.00" y="763" text-anchor="middle" font-size="10">MACH-10</text>
+<text x="1032.00" y="584" text-anchor="middle" font-size="9">n atyp.=21</text>
+<line class="whisker" x1="1128.0" y1="633.30" x2="1128.0" y2="727.23"/>
+<line class="whisker" x1="1112.00" y1="633.30" x2="1144.00" y2="633.30"/>
+<line class="whisker" x1="1112.00" y1="727.23" x2="1144.00" y2="727.23"/>
+<rect class="box" x="1104.00" y="668.52" width="48.00" height="23.48"/>
+<line class="median" x1="1104.00" y1="678.63" x2="1152.00" y2="678.63"/>
+<text x="1128.00" y="763" text-anchor="middle" font-size="10">MACH-11</text>
+<text x="1128.00" y="584" text-anchor="middle" font-size="9">n atyp.=13</text>
+<line class="whisker" x1="1224.0" y1="655.15" x2="1224.0" y2="745.00"/>
+<line class="whisker" x1="1208.00" y1="655.15" x2="1240.00" y2="655.15"/>
+<line class="whisker" x1="1208.00" y1="745.00" x2="1240.00" y2="745.00"/>
+<rect class="box" x="1200.00" y="688.84" width="48.00" height="22.46"/>
+<line class="median" x1="1200.00" y1="699.87" x2="1248.00" y2="699.87"/>
+<text x="1224.00" y="763" text-anchor="middle" font-size="10">MACH-12</text>
+<text x="1224.00" y="584" text-anchor="middle" font-size="9">n atyp.=9</text>
+<line class="whisker" x1="1320.0" y1="607.00" x2="1320.0" y2="689.91"/>
+<line class="whisker" x1="1304.00" y1="607.00" x2="1336.00" y2="607.00"/>
+<line class="whisker" x1="1304.00" y1="689.91" x2="1336.00" y2="689.91"/>
+<rect class="box" x="1296.00" y="638.10" width="48.00" height="20.73"/>
+<line class="median" x1="1296.00" y1="649.53" x2="1344.00" y2="649.53"/>
+<text x="1320.00" y="763" text-anchor="middle" font-size="10">MACH-13</text>
+<text x="1320.00" y="584" text-anchor="middle" font-size="9">n atyp.=121</text>
+<line class="whisker" x1="1416.0" y1="634.01" x2="1416.0" y2="705.08"/>
+<line class="whisker" x1="1400.00" y1="634.01" x2="1432.00" y2="634.01"/>
+<line class="whisker" x1="1400.00" y1="705.08" x2="1432.00" y2="705.08"/>
+<rect class="box" x="1392.00" y="660.66" width="48.00" height="17.77"/>
+<line class="median" x1="1392.00" y1="670.46" x2="1440.00" y2="670.46"/>
+<text x="1416.00" y="763" text-anchor="middle" font-size="10">MACH-14</text>
+<text x="1416.00" y="584" text-anchor="middle" font-size="9">n atyp.=55</text>
+<line class="whisker" x1="1512.0" y1="648.46" x2="1512.0" y2="710.95"/>
+<line class="whisker" x1="1496.00" y1="648.46" x2="1528.00" y2="648.46"/>
+<line class="whisker" x1="1496.00" y1="710.95" x2="1528.00" y2="710.95"/>
+<rect class="box" x="1488.00" y="671.89" width="48.00" height="15.62"/>
+<line class="median" x1="1488.00" y1="680.47" x2="1536.00" y2="680.47"/>
+<text x="1512.00" y="763" text-anchor="middle" font-size="10">MACH-15</text>
+<text x="1512.00" y="584" text-anchor="middle" font-size="9">n atyp.=84</text>
+<text x="112" y="589.00" text-anchor="end" font-size="10">235.8</text>
+<text x="112" y="749.00" text-anchor="end" font-size="10">220.1</text>
+<text x="20" y="808" font-size="16">rotation_mean_rpm</text>
+<line class="axis" x1="120" y1="985" x2="1560" y2="985"/>
+<line class="whisker" x1="168.0" y1="859.66" x2="168.0" y2="941.60"/>
+<line class="whisker" x1="152.00" y1="859.66" x2="184.00" y2="859.66"/>
+<line class="whisker" x1="152.00" y1="941.60" x2="184.00" y2="941.60"/>
+<rect class="box" x="144.00" y="890.39" width="48.00" height="20.49"/>
+<line class="median" x1="144.00" y1="900.66" x2="192.00" y2="900.66"/>
+<text x="168.00" y="1003" text-anchor="middle" font-size="10">MACH-01</text>
+<text x="168.00" y="824" text-anchor="middle" font-size="9">n atyp.=223</text>
+<line class="whisker" x1="264.0" y1="877.16" x2="264.0" y2="949.36"/>
+<line class="whisker" x1="248.00" y1="877.16" x2="280.00" y2="877.16"/>
+<line class="whisker" x1="248.00" y1="949.36" x2="280.00" y2="949.36"/>
+<rect class="box" x="240.00" y="904.24" width="48.00" height="18.05"/>
+<line class="median" x1="240.00" y1="912.93" x2="288.00" y2="912.93"/>
+<text x="264.00" y="1003" text-anchor="middle" font-size="10">MACH-02</text>
+<text x="264.00" y="824" text-anchor="middle" font-size="9">n atyp.=271</text>
+<line class="whisker" x1="360.0" y1="849.31" x2="360.0" y2="924.35"/>
+<line class="whisker" x1="344.00" y1="849.31" x2="376.00" y2="849.31"/>
+<line class="whisker" x1="344.00" y1="924.35" x2="376.00" y2="924.35"/>
+<rect class="box" x="336.00" y="877.45" width="48.00" height="18.76"/>
+<line class="median" x1="336.00" y1="886.52" x2="384.00" y2="886.52"/>
+<text x="360.00" y="1003" text-anchor="middle" font-size="10">MACH-03</text>
+<text x="360.00" y="824" text-anchor="middle" font-size="9">n atyp.=333</text>
+<line class="whisker" x1="456.0" y1="877.81" x2="456.0" y2="949.63"/>
+<line class="whisker" x1="440.00" y1="877.81" x2="472.00" y2="877.81"/>
+<line class="whisker" x1="440.00" y1="949.63" x2="472.00" y2="949.63"/>
+<rect class="box" x="432.00" y="904.75" width="48.00" height="17.95"/>
+<line class="median" x1="432.00" y1="913.63" x2="480.00" y2="913.63"/>
+<text x="456.00" y="1003" text-anchor="middle" font-size="10">MACH-04</text>
+<text x="456.00" y="824" text-anchor="middle" font-size="9">n atyp.=234</text>
+<line class="whisker" x1="552.0" y1="847.62" x2="552.0" y2="926.89"/>
+<line class="whisker" x1="536.00" y1="847.62" x2="568.00" y2="847.62"/>
+<line class="whisker" x1="536.00" y1="926.89" x2="568.00" y2="926.89"/>
+<rect class="box" x="528.00" y="877.35" width="48.00" height="19.82"/>
+<line class="median" x1="528.00" y1="887.14" x2="576.00" y2="887.14"/>
+<text x="552.00" y="1003" text-anchor="middle" font-size="10">MACH-05</text>
+<text x="552.00" y="824" text-anchor="middle" font-size="9">n atyp.=193</text>
+<line class="whisker" x1="648.0" y1="867.53" x2="648.0" y2="959.78"/>
+<line class="whisker" x1="632.00" y1="867.53" x2="664.00" y2="867.53"/>
+<line class="whisker" x1="632.00" y1="959.78" x2="664.00" y2="959.78"/>
+<rect class="box" x="624.00" y="902.13" width="48.00" height="23.06"/>
+<line class="median" x1="624.00" y1="913.92" x2="672.00" y2="913.92"/>
+<text x="648.00" y="1003" text-anchor="middle" font-size="10">MACH-06</text>
+<text x="648.00" y="824" text-anchor="middle" font-size="9">n atyp.=90</text>
+<line class="whisker" x1="744.0" y1="846.50" x2="744.0" y2="954.41"/>
+<line class="whisker" x1="728.00" y1="846.50" x2="760.00" y2="846.50"/>
+<line class="whisker" x1="728.00" y1="954.41" x2="760.00" y2="954.41"/>
+<rect class="box" x="720.00" y="886.96" width="48.00" height="26.98"/>
+<line class="median" x1="720.00" y1="900.81" x2="768.00" y2="900.81"/>
+<text x="744.00" y="1003" text-anchor="middle" font-size="10">MACH-07</text>
+<text x="744.00" y="824" text-anchor="middle" font-size="9">n atyp.=59</text>
+<line class="whisker" x1="840.0" y1="825.00" x2="840.0" y2="949.72"/>
+<line class="whisker" x1="824.00" y1="825.00" x2="856.00" y2="825.00"/>
+<line class="whisker" x1="824.00" y1="949.72" x2="856.00" y2="949.72"/>
+<rect class="box" x="816.00" y="871.77" width="48.00" height="31.18"/>
+<line class="median" x1="816.00" y1="886.46" x2="864.00" y2="886.46"/>
+<text x="840.00" y="1003" text-anchor="middle" font-size="10">MACH-08</text>
+<text x="840.00" y="824" text-anchor="middle" font-size="9">n atyp.=24</text>
+<line class="whisker" x1="936.0" y1="832.27" x2="936.0" y2="969.98"/>
+<line class="whisker" x1="920.00" y1="832.27" x2="952.00" y2="832.27"/>
+<line class="whisker" x1="920.00" y1="969.98" x2="952.00" y2="969.98"/>
+<rect class="box" x="912.00" y="883.91" width="48.00" height="34.43"/>
+<line class="median" x1="912.00" y1="898.09" x2="960.00" y2="898.09"/>
+<text x="936.00" y="1003" text-anchor="middle" font-size="10">MACH-09</text>
+<text x="936.00" y="824" text-anchor="middle" font-size="9">n atyp.=28</text>
+<line class="whisker" x1="1032.0" y1="845.19" x2="1032.0" y2="985.00"/>
+<line class="whisker" x1="1016.00" y1="845.19" x2="1048.00" y2="845.19"/>
+<line class="whisker" x1="1016.00" y1="985.00" x2="1048.00" y2="985.00"/>
+<rect class="box" x="1008.00" y="897.62" width="48.00" height="34.95"/>
+<line class="median" x1="1008.00" y1="910.84" x2="1056.00" y2="910.84"/>
+<text x="1032.00" y="1003" text-anchor="middle" font-size="10">MACH-10</text>
+<text x="1032.00" y="824" text-anchor="middle" font-size="9">n atyp.=20</text>
+<line class="whisker" x1="1128.0" y1="832.24" x2="1128.0" y2="970.90"/>
+<line class="whisker" x1="1112.00" y1="832.24" x2="1144.00" y2="832.24"/>
+<line class="whisker" x1="1112.00" y1="970.90" x2="1144.00" y2="970.90"/>
+<rect class="box" x="1104.00" y="884.24" width="48.00" height="34.67"/>
+<line class="median" x1="1104.00" y1="897.27" x2="1152.00" y2="897.27"/>
+<text x="1128.00" y="1003" text-anchor="middle" font-size="10">MACH-11</text>
+<text x="1128.00" y="824" text-anchor="middle" font-size="9">n atyp.=12</text>
+<line class="whisker" x1="1224.0" y1="835.42" x2="1224.0" y2="967.02"/>
+<line class="whisker" x1="1208.00" y1="835.42" x2="1240.00" y2="835.42"/>
+<line class="whisker" x1="1208.00" y1="967.02" x2="1240.00" y2="967.02"/>
+<rect class="box" x="1200.00" y="884.77" width="48.00" height="32.90"/>
+<line class="median" x1="1200.00" y1="898.64" x2="1248.00" y2="898.64"/>
+<text x="1224.00" y="1003" text-anchor="middle" font-size="10">MACH-12</text>
+<text x="1224.00" y="824" text-anchor="middle" font-size="9">n atyp.=13</text>
+<line class="whisker" x1="1320.0" y1="839.89" x2="1320.0" y2="961.56"/>
+<line class="whisker" x1="1304.00" y1="839.89" x2="1336.00" y2="839.89"/>
+<line class="whisker" x1="1304.00" y1="961.56" x2="1336.00" y2="961.56"/>
+<rect class="box" x="1296.00" y="885.51" width="48.00" height="30.42"/>
+<line class="median" x1="1296.00" y1="900.41" x2="1344.00" y2="900.41"/>
+<text x="1320.00" y="1003" text-anchor="middle" font-size="10">MACH-13</text>
+<text x="1320.00" y="824" text-anchor="middle" font-size="9">n atyp.=151</text>
+<line class="whisker" x1="1416.0" y1="862.72" x2="1416.0" y2="965.10"/>
+<line class="whisker" x1="1400.00" y1="862.72" x2="1432.00" y2="862.72"/>
+<line class="whisker" x1="1400.00" y1="965.10" x2="1432.00" y2="965.10"/>
+<rect class="box" x="1392.00" y="901.11" width="48.00" height="25.59"/>
+<line class="median" x1="1392.00" y1="914.38" x2="1440.00" y2="914.38"/>
+<text x="1416.00" y="1003" text-anchor="middle" font-size="10">MACH-14</text>
+<text x="1416.00" y="824" text-anchor="middle" font-size="9">n atyp.=31</text>
+<line class="whisker" x1="1512.0" y1="856.77" x2="1512.0" y2="943.92"/>
+<line class="whisker" x1="1496.00" y1="856.77" x2="1528.00" y2="856.77"/>
+<line class="whisker" x1="1496.00" y1="943.92" x2="1528.00" y2="943.92"/>
+<rect class="box" x="1488.00" y="889.45" width="48.00" height="21.79"/>
+<line class="median" x1="1488.00" y1="900.65" x2="1536.00" y2="900.65"/>
+<text x="1512.00" y="1003" text-anchor="middle" font-size="10">MACH-15</text>
+<text x="1512.00" y="824" text-anchor="middle" font-size="9">n atyp.=102</text>
+<text x="112" y="829.00" text-anchor="end" font-size="10">1752</text>
+<text x="112" y="989.00" text-anchor="end" font-size="10">1417</text>
+<text x="20" y="1048" font-size="16">pieces_produced</text>
+<line class="axis" x1="120" y1="1225" x2="1560" y2="1225"/>
+<line class="whisker" x1="168.0" y1="1125.10" x2="168.0" y2="1212.82"/>
+<line class="whisker" x1="152.00" y1="1125.10" x2="184.00" y2="1125.10"/>
+<line class="whisker" x1="152.00" y1="1212.82" x2="184.00" y2="1212.82"/>
+<rect class="box" x="144.00" y="1157.99" width="48.00" height="21.93"/>
+<line class="median" x1="144.00" y1="1162.06" x2="192.00" y2="1162.06"/>
+<text x="168.00" y="1243" text-anchor="middle" font-size="10">MACH-01</text>
+<text x="168.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="264.0" y1="1122.26" x2="264.0" y2="1213.22"/>
+<line class="whisker" x1="248.00" y1="1122.26" x2="280.00" y2="1122.26"/>
+<line class="whisker" x1="248.00" y1="1213.22" x2="280.00" y2="1213.22"/>
+<rect class="box" x="240.00" y="1156.37" width="48.00" height="22.74"/>
+<line class="median" x1="240.00" y1="1160.43" x2="288.00" y2="1160.43"/>
+<text x="264.00" y="1243" text-anchor="middle" font-size="10">MACH-02</text>
+<text x="264.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="360.0" y1="1065.81" x2="360.0" y2="1225.00"/>
+<line class="whisker" x1="344.00" y1="1065.81" x2="376.00" y2="1065.81"/>
+<line class="whisker" x1="344.00" y1="1225.00" x2="376.00" y2="1225.00"/>
+<rect class="box" x="336.00" y="1125.51" width="48.00" height="39.80"/>
+<line class="median" x1="336.00" y1="1132.82" x2="384.00" y2="1132.82"/>
+<text x="360.00" y="1243" text-anchor="middle" font-size="10">MACH-03</text>
+<text x="360.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="456.0" y1="1127.13" x2="456.0" y2="1211.60"/>
+<line class="whisker" x1="440.00" y1="1127.13" x2="472.00" y2="1127.13"/>
+<line class="whisker" x1="440.00" y1="1211.60" x2="472.00" y2="1211.60"/>
+<rect class="box" x="432.00" y="1158.81" width="48.00" height="21.12"/>
+<line class="median" x1="432.00" y1="1162.87" x2="480.00" y2="1162.87"/>
+<text x="456.00" y="1243" text-anchor="middle" font-size="10">MACH-04</text>
+<text x="456.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="552.0" y1="1069.87" x2="552.0" y2="1222.56"/>
+<line class="whisker" x1="536.00" y1="1069.87" x2="568.00" y2="1069.87"/>
+<line class="whisker" x1="536.00" y1="1222.56" x2="568.00" y2="1222.56"/>
+<rect class="box" x="528.00" y="1127.13" width="48.00" height="38.17"/>
+<line class="median" x1="528.00" y1="1133.63" x2="576.00" y2="1133.63"/>
+<text x="552.00" y="1243" text-anchor="middle" font-size="10">MACH-05</text>
+<text x="552.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="648.0" y1="1071.50" x2="648.0" y2="1224.19"/>
+<line class="whisker" x1="632.00" y1="1071.50" x2="664.00" y2="1071.50"/>
+<line class="whisker" x1="632.00" y1="1224.19" x2="664.00" y2="1224.19"/>
+<rect class="box" x="624.00" y="1128.76" width="48.00" height="38.17"/>
+<line class="median" x1="624.00" y1="1135.25" x2="672.00" y2="1135.25"/>
+<text x="648.00" y="1243" text-anchor="middle" font-size="10">MACH-06</text>
+<text x="648.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="744.0" y1="1065.00" x2="744.0" y2="1224.19"/>
+<line class="whisker" x1="728.00" y1="1065.00" x2="760.00" y2="1065.00"/>
+<line class="whisker" x1="728.00" y1="1224.19" x2="760.00" y2="1224.19"/>
+<rect class="box" x="720.00" y="1124.70" width="48.00" height="39.80"/>
+<line class="median" x1="720.00" y1="1131.19" x2="768.00" y2="1131.19"/>
+<text x="744.00" y="1243" text-anchor="middle" font-size="10">MACH-07</text>
+<text x="744.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="840.0" y1="1089.77" x2="840.0" y2="1219.72"/>
+<line class="whisker" x1="824.00" y1="1089.77" x2="856.00" y2="1089.77"/>
+<line class="whisker" x1="824.00" y1="1219.72" x2="856.00" y2="1219.72"/>
+<rect class="box" x="816.00" y="1138.50" width="48.00" height="32.49"/>
+<line class="median" x1="816.00" y1="1144.19" x2="864.00" y2="1144.19"/>
+<text x="840.00" y="1243" text-anchor="middle" font-size="10">MACH-08</text>
+<text x="840.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="936.0" y1="1098.30" x2="936.0" y2="1218.50"/>
+<line class="whisker" x1="920.00" y1="1098.30" x2="952.00" y2="1098.30"/>
+<line class="whisker" x1="920.00" y1="1218.50" x2="952.00" y2="1218.50"/>
+<rect class="box" x="912.00" y="1143.38" width="48.00" height="30.05"/>
+<line class="median" x1="912.00" y1="1148.25" x2="960.00" y2="1148.25"/>
+<text x="936.00" y="1243" text-anchor="middle" font-size="10">MACH-09</text>
+<text x="936.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="1032.0" y1="1123.07" x2="1032.0" y2="1214.04"/>
+<line class="whisker" x1="1016.00" y1="1123.07" x2="1048.00" y2="1123.07"/>
+<line class="whisker" x1="1016.00" y1="1214.04" x2="1048.00" y2="1214.04"/>
+<rect class="box" x="1008.00" y="1157.18" width="48.00" height="22.74"/>
+<line class="median" x1="1008.00" y1="1161.24" x2="1056.00" y2="1161.24"/>
+<text x="1032.00" y="1243" text-anchor="middle" font-size="10">MACH-10</text>
+<text x="1032.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="1128.0" y1="1105.20" x2="1128.0" y2="1215.66"/>
+<line class="whisker" x1="1112.00" y1="1105.20" x2="1144.00" y2="1105.20"/>
+<line class="whisker" x1="1112.00" y1="1215.66" x2="1144.00" y2="1215.66"/>
+<rect class="box" x="1104.00" y="1146.62" width="48.00" height="27.61"/>
+<line class="median" x1="1104.00" y1="1151.50" x2="1152.00" y2="1151.50"/>
+<text x="1128.00" y="1243" text-anchor="middle" font-size="10">MACH-11</text>
+<text x="1128.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="1224.0" y1="1119.42" x2="1224.0" y2="1213.63"/>
+<line class="whisker" x1="1208.00" y1="1119.42" x2="1240.00" y2="1119.42"/>
+<line class="whisker" x1="1208.00" y1="1213.63" x2="1240.00" y2="1213.63"/>
+<rect class="box" x="1200.00" y="1154.75" width="48.00" height="23.55"/>
+<line class="median" x1="1200.00" y1="1158.81" x2="1248.00" y2="1158.81"/>
+<text x="1224.00" y="1243" text-anchor="middle" font-size="10">MACH-12</text>
+<text x="1224.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="1320.0" y1="1111.70" x2="1320.0" y2="1215.66"/>
+<line class="whisker" x1="1304.00" y1="1111.70" x2="1336.00" y2="1111.70"/>
+<line class="whisker" x1="1304.00" y1="1215.66" x2="1336.00" y2="1215.66"/>
+<rect class="box" x="1296.00" y="1150.69" width="48.00" height="25.99"/>
+<line class="median" x1="1296.00" y1="1155.56" x2="1344.00" y2="1155.56"/>
+<text x="1320.00" y="1243" text-anchor="middle" font-size="10">MACH-13</text>
+<text x="1320.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="1416.0" y1="1086.93" x2="1416.0" y2="1220.13"/>
+<line class="whisker" x1="1400.00" y1="1086.93" x2="1432.00" y2="1086.93"/>
+<line class="whisker" x1="1400.00" y1="1220.13" x2="1432.00" y2="1220.13"/>
+<rect class="box" x="1392.00" y="1136.88" width="48.00" height="33.30"/>
+<line class="median" x1="1392.00" y1="1142.56" x2="1440.00" y2="1142.56"/>
+<text x="1416.00" y="1243" text-anchor="middle" font-size="10">MACH-14</text>
+<text x="1416.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<line class="whisker" x1="1512.0" y1="1101.14" x2="1512.0" y2="1218.10"/>
+<line class="whisker" x1="1496.00" y1="1101.14" x2="1528.00" y2="1101.14"/>
+<line class="whisker" x1="1496.00" y1="1218.10" x2="1528.00" y2="1218.10"/>
+<rect class="box" x="1488.00" y="1145.00" width="48.00" height="29.24"/>
+<line class="median" x1="1488.00" y1="1149.87" x2="1536.00" y2="1149.87"/>
+<text x="1512.00" y="1243" text-anchor="middle" font-size="10">MACH-15</text>
+<text x="1512.00" y="1064" text-anchor="middle" font-size="9">n atyp.=0</text>
+<text x="112" y="1069.00" text-anchor="end" font-size="10">163.5</text>
+<text x="112" y="1229.00" text-anchor="end" font-size="10">-33.5</text>
+</svg>

@@ -1,0 +1,4 @@
+,max_daily_capacity,max_hourly_capacity_pieces,is_active
+max_daily_capacity,15,15,15
+max_hourly_capacity_pieces,15,15,15
+is_active,15,15,15

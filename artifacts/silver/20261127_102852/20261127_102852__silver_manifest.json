@@ -1,0 +1,140 @@
+{
+  "batch_id": "20261127_102852",
+  "files": [
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__telemetry_silver.csv",
+      "sha256": "b9dee006b315b156cfbe4b7cc7206c58db6e7e12858a7145b88f6d905fcce630",
+      "size_bytes": 60531170
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__releves_incidents_silver.csv",
+      "sha256": "a8146446d1c69751c9309b349c23d53b3822756fe24c858e21e61e7a6fa942be",
+      "size_bytes": 587180
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__machine_silver.csv",
+      "sha256": "75267ec27e8d90458d537395c4b9ba7e93b325adae346d90ac5cc8d2ca2f6215",
+      "size_bytes": 5561
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__maintenance_silver.csv",
+      "sha256": "abcd7e880a1ab68c009b8d161898567d1ec632e0eb8d7575f0955e20c7b54280",
+      "size_bytes": 50198
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__transformation_log.csv",
+      "sha256": "2cc4455f2875395f5540339578d5aebe51ef594acbcbe22fb7e5c479f9a48af0",
+      "size_bytes": 5132
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__duplicate_registry.csv",
+      "sha256": "31a299bdc8d6497ff736e037ccdf12d16e8badc4f33ee5c7771af6f60fc58888",
+      "size_bytes": 419266
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__conversion_errors.csv",
+      "sha256": "110fe71d93081f50f78d511fff5877a4c61b5645018c66c6467b0a878a972fb3",
+      "size_bytes": 98
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__conflict_registry.csv",
+      "sha256": "c3628621ef22676bdc359b7e040545fad70035833f2a900fcf2f9293f7a4a396",
+      "size_bytes": 64
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__quarantine_registry.csv",
+      "sha256": "96fd56e0500f6c9f13513bcbcd7f8507486c6cccdc4b615ef201fc048ec10621",
+      "size_bytes": 68
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__telemetry_boxplot_statistics.csv",
+      "sha256": "36ec9198975eda77b2866ed9f74dafad5d3a199b5040dd3c7af142993cf4010c",
+      "size_bytes": 6933
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__telemetry_median_by_timestamp.csv",
+      "sha256": "94141e505da6baf5666c72ab5659deec4356148633a0b257d5fe8dc7fd7be6bc",
+      "size_bytes": 533665
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__telemetry_boxplots.svg",
+      "sha256": "2d5f311b00b7540bff0c8a08f7780c1d6c79407af91cc866fa0c6a9151cce42e",
+      "size_bytes": 41037
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__telemetry_median_timeline.svg",
+      "sha256": "b236cc736b6956240b9c7691e821411433819e8bb49104fccce3027afe3b510d",
+      "size_bytes": 655002
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__telemetry_correlation_pearson.csv",
+      "sha256": "4db7692c25f77e6ac6a0575cb6fccc3c582bf0e311a89d7dcea1d55ce03e8e4e",
+      "size_bytes": 469
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__telemetry_correlation_spearman.csv",
+      "sha256": "2c5fe6cab5335246f03c1281aff2925b388bd8f33f268cfbbd1764d614722cac",
+      "size_bytes": 467
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__telemetry_correlation_pair_counts.csv",
+      "sha256": "11aab22dfad70008aaf755e1f25878791bb00732a178ca4e9fd75f06519d93c0",
+      "size_bytes": 334
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__releves_incidents_correlation_pearson.csv",
+      "sha256": "5e843ee606e1d1b9088e2f0bdcbe489598ce5976a4db5d106be2c510fd88951d",
+      "size_bytes": 1866
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__releves_incidents_correlation_spearman.csv",
+      "sha256": "1a149c7d6a718a6d8739ccf3f2c15454bcc9f59ea1b7c5425fcb378056db1a27",
+      "size_bytes": 1872
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__releves_incidents_correlation_pair_counts.csv",
+      "sha256": "2d71b65bc0ce5d6146d9534d20260df5ebcc8ecabfe53ac2d1952f9634a6a469",
+      "size_bytes": 882
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__machine_correlation_pearson.csv",
+      "sha256": "88f901ffeb62f06e49394b0e512a13f20869baeccb7caea9552be65d1f0e9b29",
+      "size_bytes": 156
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__machine_correlation_spearman.csv",
+      "sha256": "70cd905f59fd46b23d525af2ff1b9793ca402a94b1dde3c879bce2d7de164f0d",
+      "size_bytes": 130
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__machine_correlation_pair_counts.csv",
+      "sha256": "dbecc3fde3cd7c34fa6a75171a2c39e28faecb1db239508b281bc3a9bc8b90c2",
+      "size_bytes": 144
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__maintenance_correlation_pearson.csv",
+      "sha256": "950290c6f12b84d6d2fc2509e29d0fd104537a50ba48b1e52aa13302cec67523",
+      "size_bytes": 35
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__maintenance_correlation_spearman.csv",
+      "sha256": "950290c6f12b84d6d2fc2509e29d0fd104537a50ba48b1e52aa13302cec67523",
+      "size_bytes": 35
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__maintenance_correlation_pair_counts.csv",
+      "sha256": "d99738c94ed2eb5f28aa4492b1bf24a97ebe8badc928fa15e4734d8edb50b36a",
+      "size_bytes": 37
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__silver_quality_report.json",
+      "sha256": "d939a418ae79895e130a6221ce7f1d2217e923d414a7654faed6037b77058516",
+      "size_bytes": 3888
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\silver\\20261127_102852\\20261127_102852__silver_quality_report.md",
+      "sha256": "6e2d792117f68464108f11530e6deea65b22302cd5fec4dc70e1ded1730c7ad7",
+      "size_bytes": 1696
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+,temperature_c,pressure_bar,voltage_mean_v,rotation_mean_rpm,pieces_produced
+temperature_c,133398,132425,133398,132460,133398
+pressure_bar,132425,133298,133298,132350,133298
+voltage_mean_v,133398,133298,134280,133332,134280
+rotation_mean_rpm,132460,132350,133332,133332,133332
+pieces_produced,133398,133298,134280,133332,134280

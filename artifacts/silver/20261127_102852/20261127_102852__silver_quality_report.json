@@ -1,0 +1,120 @@
+{
+  "batch_id": "20261127_102852",
+  "generated_at_utc": "2026-11-30T14:32:03.808482+00:00",
+  "contract_version": "silver-contract-v1",
+  "pipeline_version": "silver-pipeline-v1",
+  "status": "SUCCESS",
+  "assumptions": [
+    "All source timestamps are UTC.",
+    "Telemetry repetitions for the same machine and second are IoT probe stutter; first Bronze row retained.",
+    "Source suffixes correctly identify °C, bar, V, rpm and pieces unless a scale jump is detected.",
+    "Statistical outliers were submitted to business experts and judged valid for this batch.",
+    "Internal missing runs up to four hours may be linearly estimated outside maintenance windows."
+  ],
+  "outlier_policy": {
+    "retained": true,
+    "business_status": "valid_after_business_review",
+    "generic_future_rule": "An expert-confirmed isolated error may be removed; a confirmed systemic error rate above 5-10% requires a documented correction strategy. This generic rule was not triggered in this batch."
+  },
+  "imputation_policy": {
+    "constant_imputation": false,
+    "method": "linear_time_internal",
+    "maximum_missing_run_hours": 4,
+    "estimated_values_are_distinct": true,
+    "imputed_cells": {
+      "temperature_c": 52,
+      "pressure_bar": 56,
+      "rotation_mean_rpm": 68
+    }
+  },
+  "reconciliation": {
+    "telemetry": {
+      "bronze_received": 135626,
+      "silver_retained": 134280,
+      "strict_copies_discarded": 0,
+      "pseudo_duplicates_discarded": 1346,
+      "conflicts": 0,
+      "quarantine": 0
+    },
+    "releves_incidents": {
+      "bronze_received": 1245,
+      "silver_retained": 1245,
+      "strict_copies_discarded": 0,
+      "pseudo_duplicates_discarded": 0,
+      "conflicts": 0,
+      "quarantine": 0
+    },
+    "machine": {
+      "bronze_received": 15,
+      "silver_retained": 15,
+      "strict_copies_discarded": 0,
+      "pseudo_duplicates_discarded": 0,
+      "conflicts": 0,
+      "quarantine": 0
+    },
+    "maintenance": {
+      "bronze_received": 115,
+      "silver_retained": 115,
+      "strict_copies_discarded": 0,
+      "pseudo_duplicates_discarded": 0,
+      "conflicts": 0,
+      "quarantine": 0
+    }
+  },
+  "keys": {
+    "machine": {
+      "keys": [
+        "machine_code"
+      ],
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_unique": true
+    },
+    "maintenance": {
+      "keys": [
+        "maintenance_id"
+      ],
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_unique": true
+    },
+    "releves_incidents": {
+      "keys": [
+        "incident_id"
+      ],
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_unique": true
+    },
+    "telemetry": {
+      "keys": [
+        "machine_id",
+        "measured_at_utc"
+      ],
+      "null_key_rows": 0,
+      "duplicate_key_rows": 0,
+      "is_unique": true
+    }
+  },
+  "conversion_error_count": 0,
+  "statistical_outlier_rows": 5591,
+  "unit_scale_review_rows": 227,
+  "inputs": {
+    "telemetry": {
+      "path": "D:\\indusense\\artifacts\\ingestion\\bronze\\20261127_102852__telemetry.csv",
+      "sha256": "26beb7d4d886bc6b86d529bf61f1524f85a7cff8584c994aacaa1f8afd4de818"
+    },
+    "releves_incidents": {
+      "path": "D:\\indusense\\artifacts\\ingestion\\bronze\\20261127_102852__releves_incidents.csv",
+      "sha256": "6eb3ae68539fb7fb3f495ab512fa1d2a399557bda193e3105d5326f9ff4f26e2"
+    },
+    "machine": {
+      "path": "D:\\indusense\\artifacts\\ingestion\\bronze\\20261127_102852__machine.csv",
+      "sha256": "1bc1771e5e66787a1fe10f7e0cc46e546897974359f6bbdf56f8ef7679b287b4"
+    },
+    "maintenance": {
+      "path": "D:\\indusense\\artifacts\\ingestion\\bronze\\20261127_102852__maintenance.csv",
+      "sha256": "e8eec7673a011808675c5e94bcf6060e82d71377aff926582d60249690b35db8"
+    }
+  }
+}

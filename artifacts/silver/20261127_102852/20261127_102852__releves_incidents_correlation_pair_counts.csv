@@ -1,0 +1,11 @@
+,severity,type_surchauffe,type_baisse_pression,type_vibration,type_bruit_mecanique,type_surconsommation,type_blocage_mecanique,type_alarme_capteur,type_arret_urgence,type_defaut_qualite
+severity,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
+type_surchauffe,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
+type_baisse_pression,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
+type_vibration,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
+type_bruit_mecanique,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
+type_surconsommation,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
+type_blocage_mecanique,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
+type_alarme_capteur,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
+type_arret_urgence,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
+type_defaut_qualite,1245,1245,1245,1245,1245,1245,1245,1245,1245,1245
