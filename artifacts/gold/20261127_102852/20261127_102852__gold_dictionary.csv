@@ -1,0 +1,70 @@
+column,role,source,calculation,fit_required,allowed_in_model
+machine_code,candidate_feature,machine,Reference value known at prediction time.,True,True
+model,candidate_feature,machine,Reference value known at prediction time.,True,True
+production_line,candidate_feature,machine,Reference value known at prediction time.,True,True
+location,candidate_feature,machine,Reference value known at prediction time.,True,True
+criticality,candidate_feature,machine,Reference value known at prediction time.,True,True
+max_hourly_capacity_pieces,candidate_feature,machine,Reference value known at prediction time.,False,True
+temperature_c_last_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+temperature_c_mean_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+temperature_c_std_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+temperature_c_min_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+temperature_c_max_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+temperature_c_trend_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+temperature_c_n_points_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+temperature_c_missing_ratio_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pressure_bar_last_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pressure_bar_mean_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pressure_bar_std_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pressure_bar_min_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pressure_bar_max_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pressure_bar_trend_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pressure_bar_n_points_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pressure_bar_missing_ratio_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+voltage_mean_v_last_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+voltage_mean_v_mean_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+voltage_mean_v_std_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+voltage_mean_v_min_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+voltage_mean_v_max_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+voltage_mean_v_trend_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+voltage_mean_v_n_points_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+voltage_mean_v_missing_ratio_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+rotation_mean_rpm_last_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+rotation_mean_rpm_mean_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+rotation_mean_rpm_std_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+rotation_mean_rpm_min_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+rotation_mean_rpm_max_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+rotation_mean_rpm_trend_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+rotation_mean_rpm_n_points_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+rotation_mean_rpm_missing_ratio_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pieces_produced_last_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pieces_produced_mean_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pieces_produced_std_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pieces_produced_min_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pieces_produced_max_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pieces_produced_trend_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pieces_produced_n_points_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+pieces_produced_missing_ratio_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+utilization_ratio_last_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+utilization_ratio_mean_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+utilization_ratio_std_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+utilization_ratio_min_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+utilization_ratio_max_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+utilization_ratio_trend_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+utilization_ratio_n_points_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+utilization_ratio_missing_ratio_6h,candidate_feature,telemetry,"Derived strictly from [t-6h, t); at least 3 of 6 expected hourly points.",False,True
+hour_sin,candidate_feature,predicted_at,Deterministic cyclical encoding known at t.,False,True
+hour_cos,candidate_feature,predicted_at,Deterministic cyclical encoding known at t.,False,True
+weekday_sin,candidate_feature,predicted_at,Deterministic cyclical encoding known at t.,False,True
+weekday_cos,candidate_feature,predicted_at,Deterministic cyclical encoding known at t.,False,True
+incidents_known_24h,candidate_feature,releves_incidents,Only incidents at least 1 hour old are considered known at t.,False,True
+incidents_known_7d,candidate_feature,releves_incidents,Only incidents at least 1 hour old are considered known at t.,False,True
+max_known_incident_severity_24h,candidate_feature,releves_incidents,Only incidents at least 1 hour old are considered known at t.,False,True
+hours_since_last_maintenance,candidate_feature,maintenance,Only maintenance events strictly before t are used.,False,True
+maintenances_known_30d,candidate_feature,maintenance,Only maintenance events strictly before t are used.,False,True
+max_hourly_capacity_pieces,candidate_feature,machine,Reference value known at prediction time.,False,True
+prediction_id,identifier,Gold,"Stable hash of machine, t and contract version.",False,False
+predicted_at,split_and_audit,telemetry,Prediction instant; prohibited as a raw model feature.,False,False
+label,target,confirmed failures,"1 iff a confirmed failure occurs in (t,t+24h]; never a feature.",False,False
+confirmed_failure_event_id,target_audit,incidents,Future event identifier; prohibited as a feature.,False,False
+split_assignment,split_metadata,Gold,UNASSIGNED until a split strategy is chosen.,False,False

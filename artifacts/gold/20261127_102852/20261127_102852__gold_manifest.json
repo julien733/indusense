@@ -1,0 +1,46 @@
+{
+  "gold_contract_version": "gold-contract-v1",
+  "gold_pipeline_version": "gold-pipeline-v1",
+  "files": [
+    {
+      "path": "D:\\indusense\\data\\gold\\gold.parquet",
+      "sha256": "e4f43a160287fcd8cea7a48059dc97018353f3feec5dc712b7af0c784a226437",
+      "size_bytes": 22628931
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\gold\\20261127_102852\\20261127_102852__gold_dictionary.csv",
+      "sha256": "1cc880a324d541a0492770970bcf6c09d3c3da26f9f19cb6efaeb5f07fe7ce8e",
+      "size_bytes": 8999
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\gold\\20261127_102852\\20261127_102852__gold_contract.md",
+      "sha256": "aac2345f10863ff86e922d34219911d42fbcab313f6f818ffaa1d5cb38b9029d",
+      "size_bytes": 2293
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\gold\\20261127_102852\\20261127_102852__confirmed_failure_events.csv",
+      "sha256": "c3cff46d8b5a89475e75f8077332f638ab83c1b48c284035fbe8b83f20b4ec0c",
+      "size_bytes": 1716
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\gold\\20261127_102852\\20261127_102852__preprocessing_plan.json",
+      "sha256": "c7e31009d0303c87cac90dd9f415333f4cd6f313cfb7c5348ccb6835fd72fd78",
+      "size_bytes": 3058
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\gold\\20261127_102852\\20261127_102852__gold_quality_report.json",
+      "sha256": "a137f463f098120edf4594fe6d2092ef1375608fb10e1fa9f5548bd725890bca",
+      "size_bytes": 2012
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\gold\\20261127_102852\\20261127_102852__gold_quality_report.md",
+      "sha256": "16ec63bda51f14f01630d5d259dde20563b10d74249a2c65e18cad4a7b6c0e64",
+      "size_bytes": 1809
+    },
+    {
+      "path": "D:\\indusense\\artifacts\\gold\\20261127_102852\\20261127_102852__split_marking_note.md",
+      "sha256": "7bc92da1ee463a97f6efb3a963fb8a4f7b31ae34496a9fd270a5a60888f13b6f",
+      "size_bytes": 896
+    }
+  ]
+}

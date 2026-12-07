@@ -1,0 +1,99 @@
+{
+  "status": "NOT_FITTED_NO_SPLIT_SELECTED",
+  "numeric_features": [
+    "temperature_c_last_6h",
+    "temperature_c_mean_6h",
+    "temperature_c_std_6h",
+    "temperature_c_min_6h",
+    "temperature_c_max_6h",
+    "temperature_c_trend_6h",
+    "temperature_c_n_points_6h",
+    "temperature_c_missing_ratio_6h",
+    "pressure_bar_last_6h",
+    "pressure_bar_mean_6h",
+    "pressure_bar_std_6h",
+    "pressure_bar_min_6h",
+    "pressure_bar_max_6h",
+    "pressure_bar_trend_6h",
+    "pressure_bar_n_points_6h",
+    "pressure_bar_missing_ratio_6h",
+    "voltage_mean_v_last_6h",
+    "voltage_mean_v_mean_6h",
+    "voltage_mean_v_std_6h",
+    "voltage_mean_v_min_6h",
+    "voltage_mean_v_max_6h",
+    "voltage_mean_v_trend_6h",
+    "voltage_mean_v_n_points_6h",
+    "voltage_mean_v_missing_ratio_6h",
+    "rotation_mean_rpm_last_6h",
+    "rotation_mean_rpm_mean_6h",
+    "rotation_mean_rpm_std_6h",
+    "rotation_mean_rpm_min_6h",
+    "rotation_mean_rpm_max_6h",
+    "rotation_mean_rpm_trend_6h",
+    "rotation_mean_rpm_n_points_6h",
+    "rotation_mean_rpm_missing_ratio_6h",
+    "pieces_produced_last_6h",
+    "pieces_produced_mean_6h",
+    "pieces_produced_std_6h",
+    "pieces_produced_min_6h",
+    "pieces_produced_max_6h",
+    "pieces_produced_trend_6h",
+    "pieces_produced_n_points_6h",
+    "pieces_produced_missing_ratio_6h",
+    "utilization_ratio_last_6h",
+    "utilization_ratio_mean_6h",
+    "utilization_ratio_std_6h",
+    "utilization_ratio_min_6h",
+    "utilization_ratio_max_6h",
+    "utilization_ratio_trend_6h",
+    "utilization_ratio_n_points_6h",
+    "utilization_ratio_missing_ratio_6h",
+    "hour_sin",
+    "hour_cos",
+    "weekday_sin",
+    "weekday_cos",
+    "incidents_known_24h",
+    "incidents_known_7d",
+    "max_known_incident_severity_24h",
+    "hours_since_last_maintenance",
+    "maintenances_known_30d",
+    "max_hourly_capacity_pieces"
+  ],
+  "categorical_features": [
+    "machine_code",
+    "model",
+    "production_line",
+    "location",
+    "criticality"
+  ],
+  "identifier_columns_not_features": [
+    "prediction_id"
+  ],
+  "target_and_future_columns_prohibited": [
+    "label",
+    "label_status",
+    "confirmed_failure_event_id",
+    "confirmed_failure_at_utc",
+    "target_window_start_exclusive",
+    "target_window_end_inclusive",
+    "label_available_at"
+  ],
+  "excluded_columns": {
+    "comments": "free text and personal-data risk",
+    "is_active": "constant",
+    "max_daily_capacity": "99.98% correlated with hourly capacity",
+    "silver_estimates": "retrospective interpolation may see the future"
+  },
+  "future_pipeline": {
+    "numeric": [
+      "train-only imputation",
+      "RobustScaler fitted on train only"
+    ],
+    "categorical": [
+      "OneHotEncoder(handle_unknown='ignore') fitted on train only"
+    ],
+    "machine_policy": "machine_code is a feature for the known fleet; retrain when a new machine is introduced",
+    "smote": "not part of canonical Gold and not enabled by default"
+  }
+}
