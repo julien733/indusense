@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Local DVC reserve (demonstration only; not a backup)
+.dvc-storage/
