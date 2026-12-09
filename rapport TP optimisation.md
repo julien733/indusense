@@ -63,9 +63,13 @@ Calssification, car la panne n'est pas juste une anomalie, elle se construit/pr�
 Ajout du dashboard Optuna : importance des hyper-paramètres (n_estimators, max_samples, min_samples_split, max_depth, min_samples_leaf, class_weight)
 Optimisation du PR-AUC, 60 essais, PR-AUC amélioré de 0.6271 à 0.6356 (en test).
 
-TODO : MLFlow
-TODO : classement d'importance des features
-TODO : ajout d'illustrations au rapport + explication des choix
+
+
+# TODO
+MLFlow
+classement d'importance des features
+ajout d'illustrations au rapport + explication des choix
+faire fonctionner codecarbon
 
 # Next
 Grid+Optuna avec plages de paramètres optimisées : bof, manque de ressources
