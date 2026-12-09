@@ -11,4 +11,3 @@ wheels/
 
 # Local DVC reserve (demonstration only; not a backup)
 .dvc-storage/
-uv.lock
