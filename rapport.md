@@ -70,3 +70,5 @@ TODO : ajout d'illustrations au rapport + explication des choix
 # Next
 Grid+Optuna avec plages de paramètres optimisées : bof, manque de ressources
 Essai d'un Gradient boosting ?
+Revoir l'horizon ?
+Optimiser les FP <<
