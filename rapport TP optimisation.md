@@ -83,15 +83,15 @@ Optimiser les FP <<
 
 ## Comparaison B5 suivie dans MLflow
 
-Le notebook `01_b5_optuna_random_forest.ipynb` compare les quatre r?f?rences suivantes sur le m?me Gold : un mod?le na?f, une r?gression logistique, une Random Forest et XGBoost.
+Le notebook `01_b5_optuna_random_forest.ipynb` compare les quatre références suivantes sur le même Gold : un modèle naïf, une régression logistique, une Random Forest et XGBoost.
 
-Les observations sont tri?es par `window_start` globalement, et non par machine. Une marge de 24 h est retir?e avant validation et test : une cible qui regarde 24 h dans le futur ne peut pas recouvrir le split suivant.
+Les observations sont triées par `window_start` globalement, et non par machine. Une marge de 24 h est retirée avant validation et test : une cible qui regarde 24 h dans le futur ne peut pas recouvrir le split suivant.
 
-La **PR-AUC validation** est la m?trique de s?lection car les pannes sont rares. La ROC-AUC contr?le que le classement est meilleur que le hasard ; pr?cision, rappel, F1, Brier et matrice de confusion compl?tent l'analyse. Le seuil minimise le co?t p?dagogique `1 ? faux positif + 100 ? faux n?gatif`.
+La **PR-AUC validation** est la métrique de sélection car les pannes sont rares. La ROC-AUC contrôle que le classement est meilleur que le hasard ; précision, rappel, F1, Brier et matrice de confusion complètent l'analyse. Le seuil minimise le coût p?dagogique `1 × faux positif + 100 × faux négatif`.
 
-Les runs MLflow journalisent les param?tres, m?triques, matrices de confusion et figures. Le meilleur rappel est affich? comme diagnostic, mais le registre s?lectionne le meilleur mod?le par PR-AUC validation. L'importance des variables de la Random Forest est descriptive : elle ne prouve pas une causalit?.
+Les runs MLflow journalisent les paramètres, métriques, matrices de confusion et figures. Le meilleur rappel est affiché comme diagnostic, mais le registre sélectionne le meilleur modèle par PR-AUC validation. L'importance des variables de la Random Forest est descriptive : elle ne prouve pas une causalité.
 
-### Illustrations ? ins?rer apr?s ex?cution
+### Illustrations à insérer après exécution
 
 Les matrices de confusion et le tableau comparatif sont disponibles dans les artefacts MLflow. Le notebook exporte aussi l'illustration suivante :
 
