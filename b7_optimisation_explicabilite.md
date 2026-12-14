@@ -92,7 +92,7 @@ les briques `src/` en un enchaînement rejouable via `python scripts/….py`.
 
 ## Données & point de départ
 
-- **ML (maintenance)** : votre `indusense_gold.parquet` — features rolling 6h/12h/24h, lookback incidents,
+- **ML (maintenance)** : `data/gold_ref/gold_dataset_20260622-080603.parquet` — features rolling 6h/12h/24h, lookback incidents,
   labels multi-horizons. On travaille sur **un horizon** (ex. `label_failure_next_24h`). Réutilisez **votre split
   temporel** (`train < val < test`) ; le test reste **intouché** jusqu'à la fin. Modèle de départ : votre
   meilleur **XGBoost** baseline + ses métriques MLflow.

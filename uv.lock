@@ -1184,14 +1184,21 @@ name = "indusense"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "codecarbon" },
     { name = "dvc" },
+    { name = "pandas" },
+    { name = "pyarrow" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "ipykernel" },
+]
+ml = [
+    { name = "codecarbon" },
     { name = "matplotlib" },
     { name = "mlflow" },
     { name = "optuna" },
-    { name = "pandas" },
     { name = "pip" },
-    { name = "pyarrow" },
     { name = "scikit-learn" },
     { name = "shap" },
     { name = "skops" },
@@ -1199,30 +1206,27 @@ dependencies = [
     { name = "xgboost" },
 ]
 
-[package.dev-dependencies]
-dev = [
-    { name = "ipykernel" },
-]
-
 [package.metadata]
 requires-dist = [
-    { name = "codecarbon", specifier = ">=3,<4" },
     { name = "dvc", specifier = ">=3,<4" },
+    { name = "pandas", specifier = ">=3.1.1" },
+    { name = "pyarrow", specifier = ">=26.0.1,<27" },
+]
+
+[package.metadata.requires-dev]
+dev = [{ name = "ipykernel", specifier = ">=7.4.0" }]
+ml = [
+    { name = "codecarbon", specifier = ">=3,<4" },
     { name = "matplotlib", specifier = ">=3.10,<4" },
     { name = "mlflow", specifier = ">=3,<4" },
     { name = "optuna", specifier = ">=5.1.0" },
-    { name = "pandas", specifier = ">=3.1.1" },
     { name = "pip", specifier = ">=25,<26" },
-    { name = "pyarrow", specifier = ">=26.0.1,<27" },
     { name = "scikit-learn", specifier = ">=1.8,<2" },
     { name = "shap", specifier = ">=0.50,<1" },
     { name = "skops", specifier = ">=0.16,<0.17" },
     { name = "sqlalchemy", specifier = ">=2.0.46" },
     { name = "xgboost", specifier = ">=3,<4" },
 ]
-
-[package.metadata.requires-dev]
-dev = [{ name = "ipykernel", specifier = ">=7.4.0" }]
 
 [[package]]
 name = "ipykernel"
