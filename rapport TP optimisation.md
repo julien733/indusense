@@ -70,6 +70,10 @@ MLFlow
 classement d'importance des features
 ajout d'illustrations au rapport + explication des choix
 faire fonctionner codecarbon
+vérifier que le tri est temporel (pas de regroupement machine)
+mettre en avant la comparaison avec le modèle naïf
+sortir la métrique ROC-AUC (doit être > 0,5 = mieux qu'un algo aléatoire)
+justifier le choix d'algo et de métriques
 
 # Next
 Grid+Optuna avec plages de paramètres optimisées : bof, manque de ressources
