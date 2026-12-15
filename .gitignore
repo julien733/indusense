@@ -15,4 +15,4 @@ wheels/
 optuna_studies/
 mlflow.db
 mlruns/
-mvtec-ad-metal-nut/
+metal_nut/
