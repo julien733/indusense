@@ -12,6 +12,9 @@ from .dataset import (
     load_mask,
     split_train_validation,
 )
+from .model import build_autoencoder, model_description
+from .train import train_autoencoder
+from .anomaly import calibrate_healthy_thresholds, pixel_auroc, reconstruction_scores
 
 __all__ = [
     "DEFECT_TYPES",
@@ -26,4 +29,10 @@ __all__ = [
     "load_images",
     "load_mask",
     "split_train_validation",
+    "build_autoencoder",
+    "model_description",
+    "train_autoencoder",
+    "calibrate_healthy_thresholds",
+    "pixel_auroc",
+    "reconstruction_scores",
 ]
